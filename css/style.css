@@ -115,3 +115,9 @@ body {
         opacity: 0;
     }
 }
+
+.js-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
