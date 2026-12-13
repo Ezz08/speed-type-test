@@ -61,7 +61,7 @@ typeflow/
 1. clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Ezz08/speed-type-test.git
 ```
 
 2. open the project folder.
