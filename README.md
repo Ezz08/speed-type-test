@@ -33,7 +33,7 @@ https://ezz08.github.io/speed-type-test/
 
 ### typing in progress
 
-![typing in progress](./img/in progress.png)
+![typing in progress](./img/in-progress.png)
 
 ### results screen
 
